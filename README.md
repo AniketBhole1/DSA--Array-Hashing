@@ -5,6 +5,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/AniketBhole1/DSA--Array-Hashing/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/AniketBhole1/DSA--Array-Hashing/tree/main/0014-longest-common-prefix/) | Easy |
 | [0217-contains-duplicate](https://github.com/AniketBhole1/DSA--Array-Hashing/tree/main/0217-contains-duplicate/) | Easy |
 | [1929-concatenation-of-array](https://github.com/AniketBhole1/DSA--Array-Hashing/tree/main/1929-concatenation-of-array/) | Easy |
 ## Simulation
@@ -25,5 +26,10 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/AniketBhole1/DSA--Array-Hashing/tree/main/0014-longest-common-prefix/) | Easy |
 | [0242-valid-anagram](https://github.com/AniketBhole1/DSA--Array-Hashing/tree/main/0242-valid-anagram/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/AniketBhole1/DSA--Array-Hashing/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
